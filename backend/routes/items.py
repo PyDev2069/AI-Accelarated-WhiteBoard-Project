@@ -48,7 +48,7 @@ def read_item():
 
 @items_bp.route('/api/items/update', methods=['PUT'])
 def update_item():
-    data = request.get_json
+    data = request.get_json()
     new_desc = data.get('new_desc')
     name = data.get('name')
     conn = get_db_connection()

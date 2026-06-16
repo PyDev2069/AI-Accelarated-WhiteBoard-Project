@@ -1,6 +1,5 @@
 // Add page component.
 import { useState} from "react";
-import { Link } from "react-router-dom";
 import ItemAddForm from "../components/ItemAddForm";
 import React from "react";
 function AddItemPage(){

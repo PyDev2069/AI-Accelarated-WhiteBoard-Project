@@ -27,8 +27,7 @@ function ItemAddForm({name,setName,description,setDescription,handleAddItem}) {
             />
             <button type="submit">Submit Item</button>
         </form>
-        <Link to="/items">View Items</Link>
-        <Link to="/items/delete">Delete Item</Link>
+        
         </div>
     );
 }

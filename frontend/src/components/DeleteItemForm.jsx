@@ -17,8 +17,7 @@ function DeleteItemForm({name,handleDeleteItem,setName}){
                 <button type="submit" style={{ background: "red", color: "white", padding: "8px", border: "none", borderRadius: "4px", cursor: "pointer" }}>
                     Delete Item
                 </button>
-            </form>
-            <Link to="/items">View Items</Link>
+            </form>            
         </div>
     );
 }
